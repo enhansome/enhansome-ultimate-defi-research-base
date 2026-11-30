@@ -349,10 +349,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-18T22:54:08Z",
-            "open_issues": 527,
+            "open_issues": 531,
             "owner": "crytic",
             "repo": "slither",
-            "stars": 6423,
+            "stars": 6421,
             "topics": [
               "ethereum",
               "solidity",
@@ -378,7 +378,7 @@
             "open_issues": 132,
             "owner": "ConsenSysDiligence",
             "repo": "mythril",
-            "stars": 4282,
+            "stars": 4283,
             "topics": [
               "blockchain",
               "ethereum",
@@ -408,7 +408,7 @@
             "open_issues": 261,
             "owner": "trailofbits",
             "repo": "manticore",
-            "stars": 3856,
+            "stars": 3855,
             "topics": [
               "binary-analysis",
               "blockchain",
@@ -638,7 +638,7 @@
             "open_issues": 0,
             "owner": "IC3Hydra",
             "repo": "Hydra",
-            "stars": 73,
+            "stars": 74,
             "topics": [
               "bounties",
               "ethereum",
@@ -849,7 +849,7 @@
                     "language": "Elixir",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-28T00:39:12Z",
-                    "open_issues": 163,
+                    "open_issues": 164,
                     "owner": "blockscout",
                     "repo": "blockscout",
                     "stars": 4781,
@@ -925,7 +925,7 @@
                 "open_issues": 25,
                 "owner": "OffcierCia",
                 "repo": "On-Chain-Investigations-Tools-List",
-                "stars": 1993,
+                "stars": 1994,
                 "topics": [
                   "aml",
                   "awesome",
@@ -961,7 +961,7 @@
             "open_issues": 25,
             "owner": "OffcierCia",
             "repo": "On-Chain-Investigations-Tools-List",
-            "stars": 1993,
+            "stars": 1994,
             "topics": [
               "aml",
               "awesome",
@@ -988,7 +988,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:44:14.561Z",
+    "last_updated": "2026-11-30T04:13:37.429Z",
     "original_repository_info": {
       "archived": false,
       "description": "Here we collect and discuss the best DeFI & Blockchain researches and tools. Feel free to DM me on Twitter or open pool request. ",
